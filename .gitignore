@@ -1,0 +1,4 @@
+# Build outputs (the APK is published as a GitHub release asset instead)
+build/
+*.apk
+*.idsig

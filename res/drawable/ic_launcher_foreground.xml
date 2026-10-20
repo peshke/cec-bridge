@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Signal arcs over an HDMI port with a channel-up chevron; geometry matches design/RenderIcon.java. -->
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+    <!-- HDMI port -->
+    <path
+        android:pathData="M34,52 L74,52 L74,62 L68,72 L40,72 L34,62 Z"
+        android:strokeColor="#FFFFFFFF"
+        android:strokeWidth="4"
+        android:strokeLineCap="round"
+        android:strokeLineJoin="round" />
+    <!-- channel-up chevron -->
+    <path
+        android:pathData="M46.5,66 L54,58.5 L61.5,66"
+        android:strokeColor="#FFFFFFFF"
+        android:strokeWidth="4"
+        android:strokeLineCap="round"
+        android:strokeLineJoin="round" />
+    <!-- signal arcs -->
+    <path
+        android:pathData="M59.657,41.343 A8,8 0 0,0 48.343,41.343 M64.607,36.393 A15,15 0 0,0 43.393,36.393"
+        android:strokeColor="#FFFFFFFF"
+        android:strokeWidth="4"
+        android:strokeLineCap="round" />
+    <path
+        android:pathData="M51.4,44.4 a2.6,2.6 0 1,0 5.2,0 a2.6,2.6 0 1,0 -5.2,0 Z"
+        android:fillColor="#FFFFFFFF" />
+</vector>

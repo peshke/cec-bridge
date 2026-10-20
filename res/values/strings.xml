@@ -1,0 +1,4 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="a11y_desc">Sends the remote\'s channel and number keys to the TV box over HDMI-CEC instead of the TV\'s own channel app.</string>
+</resources>
