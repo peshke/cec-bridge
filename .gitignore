@@ -2,3 +2,6 @@
 build/
 *.apk
 *.idsig
+
+# Downloaded tools (scripts/get-sdk.ps1)
+sdk/

@@ -1,7 +1,9 @@
 # Builds cec-bridge.apk without Gradle: aapt2 -> javac -> d8 -> zipalign -> apksigner.
-# Usage: ./build.ps1 -Sdk <dir containing android-14 (build-tools) and android-12 (platform)>
-param([string]$Sdk = "$env:TEMP\adbpt\sdk")
+# Usage: ./build.ps1 [-Sdk <dir containing android-14 (build-tools) and android-12 (platform)>]
+# Run scripts/get-sdk.ps1 once to download the tools into ./sdk (the default).
+param([string]$Sdk = "$PSScriptRoot\sdk")
 $ErrorActionPreference = 'Stop'
+if (-not (Test-Path "$Sdk\android-14\aapt2.exe")) { throw "Android tools not found in $Sdk - run scripts/get-sdk.ps1 first" }
 $bt = "$Sdk\android-14"
 $jar = "$Sdk\android-12\android.jar"
 $here = $PSScriptRoot
